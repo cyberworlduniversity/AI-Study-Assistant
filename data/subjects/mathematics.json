@@ -1,0 +1,49 @@
+{
+  "slug": "mathematics",
+  "name": "Mathematics",
+  "topics": [
+    {
+      "title": "Algebraic Equations",
+      "summary": "An equation states that two expressions are equal; solving finds values that make the equality true.",
+      "points": "Apply the same valid operation to both sides. Simplify carefully and check the solution by substitution.",
+      "flow": "Equation → Isolate variable → Solve → Substitute to verify",
+      "example": "Solve 2x + 3 = 11: subtract 3, then divide by 2, so x = 4.",
+      "code": "2*x + 3 = 11\n2*x = 8\nx = 4",
+      "keywords": [
+        "algebra",
+        "equation",
+        "solve",
+        "variable"
+      ]
+    },
+    {
+      "title": "Statistics: Mean, Median and Mode",
+      "summary": "Mean is the arithmetic average; median is the middle value after sorting; mode is the most frequent value.",
+      "points": "The mean is sensitive to extreme values. The median is often useful for skewed data. A dataset can have more than one mode or no mode.",
+      "flow": "Collect values → Sort if needed → Calculate statistic → Interpret",
+      "example": "For 2, 3, 3, 8, mean = 4, median = 3 and mode = 3.",
+      "code": "values = [2, 3, 3, 8]\nmean = sum(values) / len(values)\nprint(mean)",
+      "keywords": [
+        "statistics",
+        "mean",
+        "median",
+        "mode",
+        "average"
+      ]
+    },
+    {
+      "title": "Probability Basics",
+      "summary": "Probability measures how likely an event is, from 0 (impossible) to 1 (certain) in the standard model.",
+      "points": "For equally likely outcomes, P(event) = favourable outcomes / total outcomes. The complement is 1 − P(event).",
+      "flow": "Define sample space → Count favourable outcomes → Divide by total outcomes",
+      "example": "A fair coin has probability 1/2 of landing heads.",
+      "code": "p_heads = 1 / 2\nprint(p_heads)",
+      "keywords": [
+        "probability",
+        "sample space",
+        "event",
+        "chance"
+      ]
+    }
+  ]
+}
