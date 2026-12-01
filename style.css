@@ -194,3 +194,140 @@ body.light{
   .site-header,.floating-card,.subject-card,.note-card,.quiz-card,.chat-panel,.search-wrap,.modal-card{background:rgba(18,25,42,.96)}
   .light .site-header,.light .floating-card,.light .subject-card,.light .note-card,.light .quiz-card,.light .chat-panel,.light .search-wrap,.light .modal-card{background:rgba(255,255,255,.96)}
 }
+
+
+/* Final responsive polish: tactile controls, glass depth and small-screen ergonomics */
+:root{
+  --glass-blur:24px;
+  --glass-line:rgba(255,255,255,.14);
+  --glass-highlight:rgba(255,255,255,.22);
+}
+button,a,input{ -webkit-tap-highlight-color:transparent; }
+button,a{touch-action:manipulation}
+:focus-visible{
+  outline:3px solid rgba(139,220,255,.9);
+  outline-offset:3px;
+}
+::selection{background:rgba(139,220,255,.3);color:#fff}
+.hero-copy,.section-heading,.assistant-info,.about-grid>div{animation:glass-rise .65s both}
+.hero-card{animation:glass-float-in .85s .08s both}
+@keyframes glass-rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes glass-float-in{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.subject-card,.note-card,.quiz-card,.chat-panel,.modal-card,.floating-card{
+  border-color:var(--glass-line);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 18px 55px rgba(0,0,0,.16);
+}
+.subject-card,.note-card,.quiz-card{
+  background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035));
+  backdrop-filter:blur(var(--glass-blur)) saturate(145%);
+  -webkit-backdrop-filter:blur(var(--glass-blur)) saturate(145%);
+}
+.subject-card:hover,.note-card:hover{
+  transform:translateY(-5px);
+  border-color:rgba(165,224,255,.42);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 22px 55px rgba(0,0,0,.24);
+}
+.chat-panel{
+  background:linear-gradient(150deg,rgba(22,31,54,.88),rgba(12,17,31,.78));
+  backdrop-filter:blur(30px) saturate(150%);
+  -webkit-backdrop-filter:blur(30px) saturate(150%);
+}
+.chat-head,.chat-form{background:rgba(255,255,255,.025)}
+.chat-form input:focus,.search-wrap:focus-within,.modal-card input:focus{
+  border-color:rgba(139,220,255,.72);
+  box-shadow:0 0 0 4px rgba(139,220,255,.1);
+}
+.btn,.nav-auth,.send-btn,.quiz-option,.suggestions button,.theme-btn,.menu-btn{
+  transition:transform .2s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease,filter .2s ease;
+}
+.btn:hover,.send-btn:hover,.quiz-option:not(:disabled):hover,.suggestions button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 28px rgba(104,177,255,.18);
+}
+.floating-card{
+  background:rgba(25,35,58,.62);
+  backdrop-filter:blur(22px) saturate(160%);
+  -webkit-backdrop-filter:blur(22px) saturate(160%);
+}
+.modal{background:rgba(3,7,15,.58);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.modal-card{
+  background:linear-gradient(145deg,rgba(28,39,65,.94),rgba(12,18,33,.96));
+  backdrop-filter:blur(32px);-webkit-backdrop-filter:blur(32px);
+}
+.light{
+  --glass-line:rgba(35,65,95,.13);
+  --text-main:#15243b;
+}
+.light body,.light{
+  background:
+    radial-gradient(ellipse at 12% 8%,rgba(110,157,255,.18),transparent 34%),
+    radial-gradient(ellipse at 88% 24%,rgba(93,205,220,.15),transparent 32%),
+    #eef4fb;
+}
+.light .subject-card,.light .note-card,.light .quiz-card{
+  background:linear-gradient(145deg,rgba(255,255,255,.88),rgba(255,255,255,.58));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 15px 40px rgba(37,67,105,.08);
+}
+.light .chat-panel,.light .modal-card{
+  background:rgba(255,255,255,.88);
+  border-color:rgba(35,65,95,.14);
+}
+.light .floating-card{background:rgba(255,255,255,.72);color:#20334c;border-color:rgba(35,65,95,.14)}
+.light .nav-links{background:rgba(255,255,255,.94)}
+@media(max-width:760px){
+  .container{width:min(100% - 32px,620px)}
+  .nav{min-height:66px}
+  .site-header .nav-links{top:66px;left:16px;right:16px;gap:5px;padding:14px;background:rgba(13,19,34,.94);backdrop-filter:blur(28px);-webkit-backdrop-filter:blur(28px)}
+  .nav-links a{padding:11px 12px;border-radius:10px}
+  .nav-links a:hover{background:rgba(255,255,255,.07)}
+  .nav-links .nav-auth,.nav-links .theme-btn{width:100%;min-height:44px}
+  .hero{padding:54px 0 46px}
+  .hero-grid{gap:20px}
+  .hero h1{font-size:clamp(38px,11vw,58px);letter-spacing:-1.6px}
+  .hero-text{font-size:16px}
+  .actions{display:grid;grid-template-columns:1fr;gap:10px}
+  .actions .btn{width:100%;min-height:48px}
+  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .stats strong{font-size:20px}
+  .stats small{font-size:11px}
+  .hero-card{min-height:250px;max-width:440px;width:100%;margin:auto}
+  .ai-orb{width:190px;height:190px}
+  .ai-orb span{width:88px;height:88px;font-size:32px}
+  .floating-card{padding:9px 11px;font-size:11px}
+  .card-one{left:0;top:18px}.card-two{right:0;top:105px}.card-three{left:4px;bottom:12px}
+  .section{padding:54px 0}
+  .section-heading{margin-bottom:24px}
+  .section-heading h2,.assistant-info h2,.about-grid h2{font-size:clamp(29px,8vw,39px)}
+  .subject-grid,.notes-grid{grid-template-columns:minmax(0,1fr);gap:12px}
+  .subject-card,.note-card{padding:19px;border-radius:18px}
+  .assistant-grid{gap:25px}
+  .chat-panel{height:min(68vh,590px);min-height:470px;border-radius:18px}
+  .chat-form{padding:10px;gap:8px}
+  .chat-form input{font-size:16px;padding:12px}
+  .send-btn{width:46px;min-width:46px}
+  .bubble{max-width:92%;font-size:14px}
+  .quiz-card{padding:20px;border-radius:18px}
+  .quiz-card h3{font-size:19px}
+  .quiz-option{min-height:46px}
+  .modal{padding:12px;align-items:end}
+  .modal-card{padding:25px 20px calc(22px + env(safe-area-inset-bottom));max-height:90dvh;overflow:auto;border-radius:24px 24px 18px 18px}
+  .footer-inner{gap:10px}
+}
+@media(max-width:380px){
+  .container{width:calc(100% - 24px)}
+  .brand{gap:7px;font-size:14px}
+  .brand-mark{width:34px;height:34px}
+  .hero h1{font-size:36px}
+  .stats{gap:6px}
+  .stats strong{font-size:18px}
+  .stats small{font-size:10px}
+  .floating-card{font-size:10px;padding:8px}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .site-header,.subject-card,.note-card,.quiz-card,.chat-panel,.floating-card,.modal-card{
+    background:rgba(15,23,40,.96);
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
