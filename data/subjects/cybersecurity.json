@@ -16,7 +16,40 @@
         "integrity",
         "availability",
         "security"
-      ]
+      ],
+      "id": "cybersecurity-001",
+      "category": "Cybersecurity",
+      "topic": "CIA Triad",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "The CIA triad is a foundational model for information security: Confidentiality, Integrity and Availability.",
+      "explanation": "The CIA triad is a foundational model for information security: Confidentiality, Integrity and Availability.",
+      "keyPoints": [
+        "Confidentiality limits unauthorized disclosure. Integrity prevents unauthorized changes. Availability ensures authorized users can access systems when needed."
+      ],
+      "examples": [
+        "Encryption supports confidentiality; hashes and signatures help verify integrity; backups support availability."
+      ],
+      "codeExamples": [
+        "# Example integrity check\nsha256sum important-file.txt"
+      ],
+      "flowDiagram": "Asset → Threat → Security control → CIA objective",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Phishing and Social Engineering",
@@ -30,7 +63,40 @@
         "social engineering",
         "email security",
         "scam"
-      ]
+      ],
+      "id": "cybersecurity-002",
+      "category": "Cybersecurity",
+      "topic": "Phishing and Social Engineering",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "Phishing is a deceptive message designed to make a person reveal information, open a malicious link or perform an unsafe action.",
+      "explanation": "Phishing is a deceptive message designed to make a person reveal information, open a malicious link or perform an unsafe action.",
+      "keyPoints": [
+        "Warning signs include urgency, unexpected attachments, mismatched domains, unusual payment requests and credential prompts. Verify using a trusted channel."
+      ],
+      "examples": [
+        "If a message asks for an urgent password reset, open the service's official app or typed address instead of its link."
+      ],
+      "codeExamples": [
+        "# Defensive checklist\n1. Verify the sender\n2. Inspect the real link destination\n3. Never share one-time codes\n4. Report suspicious messages"
+      ],
+      "flowDiagram": "Unexpected message → Inspect sender and link → Verify independently → Report or delete",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Authentication and Multi-Factor Authentication",
@@ -46,7 +112,45 @@
         "password",
         "authorization",
         "passkey"
-      ]
+      ],
+      "id": "cybersecurity-003",
+      "category": "Cybersecurity",
+      "topic": "Authentication and Multi-Factor Authentication",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "Authentication verifies who a user is; authorization determines what that user is allowed to do.",
+      "explanation": "Authentication verifies who a user is; authorization determines what that user is allowed to do.",
+      "keyPoints": [
+        "Use unique passwords, password managers, MFA and phishing-resistant passkeys where available. Apply least privilege and revoke lost sessions."
+      ],
+      "examples": [
+        "A password plus a security key provides two different authentication factors."
+      ],
+      "codeExamples": [
+        "# Security practice\nUse a unique password and enable MFA\nNever share OTPs or recovery codes"
+      ],
+      "flowDiagram": "User → Credential check → MFA challenge → Authenticated session",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     }
-  ]
+  ],
+  "metadata": {
+    "provenanceStatus": "legacy-unverified",
+    "licenseStatus": "not-declared",
+    "note": "Original source and content license were not recorded in the repository. Do not treat these records as verified external open data."
+  }
 }

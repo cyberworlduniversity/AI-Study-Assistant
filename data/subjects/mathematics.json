@@ -14,7 +14,40 @@
         "equation",
         "solve",
         "variable"
-      ]
+      ],
+      "id": "mathematics-001",
+      "category": "Mathematics",
+      "topic": "Algebraic Equations",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "An equation states that two expressions are equal; solving finds values that make the equality true.",
+      "explanation": "An equation states that two expressions are equal; solving finds values that make the equality true.",
+      "keyPoints": [
+        "Apply the same valid operation to both sides. Simplify carefully and check the solution by substitution."
+      ],
+      "examples": [
+        "Solve 2x + 3 = 11: subtract 3, then divide by 2, so x = 4."
+      ],
+      "codeExamples": [
+        "2*x + 3 = 11\n2*x = 8\nx = 4"
+      ],
+      "flowDiagram": "Equation → Isolate variable → Solve → Substitute to verify",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Statistics: Mean, Median and Mode",
@@ -29,7 +62,40 @@
         "median",
         "mode",
         "average"
-      ]
+      ],
+      "id": "mathematics-002",
+      "category": "Mathematics",
+      "topic": "Statistics: Mean, Median and Mode",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "Mean is the arithmetic average; median is the middle value after sorting; mode is the most frequent value.",
+      "explanation": "Mean is the arithmetic average; median is the middle value after sorting; mode is the most frequent value.",
+      "keyPoints": [
+        "The mean is sensitive to extreme values. The median is often useful for skewed data. A dataset can have more than one mode or no mode."
+      ],
+      "examples": [
+        "For 2, 3, 3, 8, mean = 4, median = 3 and mode = 3."
+      ],
+      "codeExamples": [
+        "values = [2, 3, 3, 8]\nmean = sum(values) / len(values)\nprint(mean)"
+      ],
+      "flowDiagram": "Collect values → Sort if needed → Calculate statistic → Interpret",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Probability Basics",
@@ -43,7 +109,45 @@
         "sample space",
         "event",
         "chance"
-      ]
+      ],
+      "id": "mathematics-003",
+      "category": "Mathematics",
+      "topic": "Probability Basics",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "Probability measures how likely an event is, from 0 (impossible) to 1 (certain) in the standard model.",
+      "explanation": "Probability measures how likely an event is, from 0 (impossible) to 1 (certain) in the standard model.",
+      "keyPoints": [
+        "For equally likely outcomes, P(event) = favourable outcomes / total outcomes. The complement is 1 − P(event)."
+      ],
+      "examples": [
+        "A fair coin has probability 1/2 of landing heads."
+      ],
+      "codeExamples": [
+        "p_heads = 1 / 2\nprint(p_heads)"
+      ],
+      "flowDiagram": "Define sample space → Count favourable outcomes → Divide by total outcomes",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     }
-  ]
+  ],
+  "metadata": {
+    "provenanceStatus": "legacy-unverified",
+    "licenseStatus": "not-declared",
+    "note": "Original source and content license were not recorded in the repository. Do not treat these records as verified external open data."
+  }
 }

@@ -15,7 +15,40 @@
         "semantic",
         "dom",
         "website"
-      ]
+      ],
+      "id": "web-development-001",
+      "category": "Web Development",
+      "topic": "HTML Structure",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "HTML defines the structure and meaning of content on a web page.",
+      "explanation": "HTML defines the structure and meaning of content on a web page.",
+      "keyPoints": [
+        "Use semantic elements such as header, nav, main, section, article and footer. Include a title, metadata and accessible labels."
+      ],
+      "examples": [
+        "A minimal semantic page contains a header and main content."
+      ],
+      "codeExamples": [
+        "<!doctype html>\n<html lang=\"en\">\n<head><title>My Page</title></head>\n<body>\n  <header>My site</header>\n  <main><h1>Hello</h1></main>\n</body>\n</html>"
+      ],
+      "flowDiagram": "HTML document → Elements → Browser DOM → Rendered page",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "CSS Responsive Design",
@@ -31,7 +64,40 @@
         "media query",
         "grid",
         "flexbox"
-      ]
+      ],
+      "id": "web-development-002",
+      "category": "Web Development",
+      "topic": "CSS Responsive Design",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "Responsive design adapts layout and content to different screen sizes and input methods.",
+      "explanation": "Responsive design adapts layout and content to different screen sizes and input methods.",
+      "keyPoints": [
+        "Use fluid widths, flexible grids, relative units, viewport metadata and media queries. Test at narrow mobile widths first."
+      ],
+      "examples": [
+        "Make a two-column grid become one column on small screens."
+      ],
+      "codeExamples": [
+        ".grid { display: grid; grid-template-columns: 1fr 1fr; }\n@media (max-width: 600px) {\n  .grid { grid-template-columns: 1fr; }\n}"
+      ],
+      "flowDiagram": "Viewport → CSS rules → Flexible layout → Device-sized UI",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "JavaScript Events and DOM",
@@ -47,7 +113,45 @@
         "event",
         "click",
         "frontend"
-      ]
+      ],
+      "id": "web-development-003",
+      "category": "Web Development",
+      "topic": "JavaScript Events and DOM",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "JavaScript can read and update the DOM and respond to user events.",
+      "explanation": "JavaScript can read and update the DOM and respond to user events.",
+      "keyPoints": [
+        "Select elements with querySelector; listen with addEventListener; update text safely with textContent; validate user input."
+      ],
+      "examples": [
+        "Show a message when a button is clicked."
+      ],
+      "codeExamples": [
+        "document.querySelector('button')\n  .addEventListener('click', () => {\n    document.querySelector('#message').textContent = 'Clicked';\n  });"
+      ],
+      "flowDiagram": "User action → Event listener → JavaScript handler → DOM update",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     }
-  ]
+  ],
+  "metadata": {
+    "provenanceStatus": "legacy-unverified",
+    "licenseStatus": "not-declared",
+    "note": "Original source and content license were not recorded in the repository. Do not treat these records as verified external open data."
+  }
 }

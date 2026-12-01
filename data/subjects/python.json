@@ -17,7 +17,40 @@
         "float",
         "string",
         "list"
-      ]
+      ],
+      "id": "python-001",
+      "category": "Python Programming",
+      "topic": "Python Variables and Data Types",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "A variable is a name that refers to a value; Python determines its type at runtime.",
+      "explanation": "A variable is a name that refers to a value; Python determines its type at runtime.",
+      "keyPoints": [
+        "Common types: int, float, str, bool, list, tuple, set and dict. Use descriptive names and suitable types."
+      ],
+      "examples": [
+        "Store a student's name and marks, then calculate the average."
+      ],
+      "codeExamples": [
+        "name = 'Anu'\nmarks = [80, 90, 85]\naverage = sum(marks) / len(marks)\nprint(name, average)"
+      ],
+      "flowDiagram": "Assign value → Python object → Use in expression → Result",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Python Conditions and Loops",
@@ -34,7 +67,40 @@
         "for loop",
         "while loop",
         "iteration"
-      ]
+      ],
+      "id": "python-002",
+      "category": "Python Programming",
+      "topic": "Python Conditions and Loops",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "Conditions choose which code runs; loops repeat a block of code.",
+      "explanation": "Conditions choose which code runs; loops repeat a block of code.",
+      "keyPoints": [
+        "if/elif/else handle decisions. for iterates over items. while repeats while a condition remains true. Avoid infinite loops."
+      ],
+      "examples": [
+        "Print numbers from one to five using a for loop."
+      ],
+      "codeExamples": [
+        "for number in range(1, 6):\n    print(number)"
+      ],
+      "flowDiagram": "Start → Check condition → Run block → Repeat or Exit",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Python Functions",
@@ -49,7 +115,40 @@
         "def",
         "parameter",
         "return"
-      ]
+      ],
+      "id": "python-003",
+      "category": "Python Programming",
+      "topic": "Python Functions",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "A function is a reusable block of code defined with def.",
+      "explanation": "A function is a reusable block of code defined with def.",
+      "keyPoints": [
+        "Functions can accept parameters, return values and keep programs modular. Use clear names and small responsibilities."
+      ],
+      "examples": [
+        "A function that adds two numbers."
+      ],
+      "codeExamples": [
+        "def add(a, b):\n    return a + b\n\nprint(add(4, 6))"
+      ],
+      "flowDiagram": "Call function → Pass arguments → Execute body → Return result",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Python File Handling and Exceptions",
@@ -65,7 +164,45 @@
         "try",
         "except",
         "open file"
-      ]
+      ],
+      "id": "python-004",
+      "category": "Python Programming",
+      "topic": "Python File Handling and Exceptions",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "File handling reads or writes persistent data; exceptions let a program respond to runtime errors.",
+      "explanation": "File handling reads or writes persistent data; exceptions let a program respond to runtime errors.",
+      "keyPoints": [
+        "Use with open(...) to close files safely. Common modes include r, w and a. Handle expected errors with try/except."
+      ],
+      "examples": [
+        "Read a text file safely."
+      ],
+      "codeExamples": [
+        "try:\n    with open('notes.txt', 'r', encoding='utf-8') as file:\n        text = file.read()\n    print(text)\nexcept FileNotFoundError:\n    print('File not found')"
+      ],
+      "flowDiagram": "Open → Read or Write → Handle errors → Close",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     }
-  ]
+  ],
+  "metadata": {
+    "provenanceStatus": "legacy-unverified",
+    "licenseStatus": "not-declared",
+    "note": "Original source and content license were not recorded in the repository. Do not treat these records as verified external open data."
+  }
 }

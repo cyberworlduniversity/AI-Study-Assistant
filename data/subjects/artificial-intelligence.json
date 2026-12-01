@@ -14,7 +14,40 @@
         "ai",
         "intelligence",
         "generative ai"
-      ]
+      ],
+      "id": "artificial-intelligence-001",
+      "category": "Artificial Intelligence",
+      "topic": "Artificial Intelligence Basics",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "Artificial Intelligence is the field of building systems that perform tasks associated with human intelligence, such as language processing, perception and prediction.",
+      "explanation": "Artificial Intelligence is the field of building systems that perform tasks associated with human intelligence, such as language processing, perception and prediction.",
+      "keyPoints": [
+        "AI is a broad field. Machine learning learns patterns from data; deep learning uses multi-layer neural networks; generative AI produces content based on learned patterns."
+      ],
+      "examples": [
+        "A spam filter predicts whether an incoming message is spam."
+      ],
+      "codeExamples": [
+        "# Conceptual classification\nfeatures = [\"sender\", \"subject\", \"message text\"]\nmodel_prediction = \"spam or not spam\""
+      ],
+      "flowDiagram": "Input → Model or rules → Inference → Output → Evaluation",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Machine Learning Types",
@@ -29,7 +62,40 @@
         "unsupervised",
         "reinforcement learning",
         "ml"
-      ]
+      ],
+      "id": "artificial-intelligence-002",
+      "category": "Artificial Intelligence",
+      "topic": "Machine Learning Types",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "Machine learning systems learn patterns from examples or interaction rather than relying only on hand-written rules.",
+      "explanation": "Machine learning systems learn patterns from examples or interaction rather than relying only on hand-written rules.",
+      "keyPoints": [
+        "Supervised learning uses labelled examples; unsupervised learning finds structure in unlabelled data; reinforcement learning learns through rewards and penalties."
+      ],
+      "examples": [
+        "A model trained on labelled email examples can classify new emails."
+      ],
+      "codeExamples": [
+        "# Typical ML workflow\n# 1. Split data\n# 2. Train model\n# 3. Evaluate on unseen data"
+      ],
+      "flowDiagram": "Data → Prepare → Train → Validate → Evaluate → Predict",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Neural Networks",
@@ -43,7 +109,45 @@
         "deep learning",
         "backpropagation",
         "neuron"
-      ]
+      ],
+      "id": "artificial-intelligence-003",
+      "category": "Artificial Intelligence",
+      "topic": "Neural Networks",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "A neural network is a model made of connected computational units arranged in layers; it learns by adjusting weights.",
+      "explanation": "A neural network is a model made of connected computational units arranged in layers; it learns by adjusting weights.",
+      "keyPoints": [
+        "A basic network includes input, hidden and output layers. Training commonly uses a loss function, backpropagation and an optimizer."
+      ],
+      "examples": [
+        "A small neural network can learn to classify simple numeric patterns."
+      ],
+      "codeExamples": [
+        "# Pseudocode\nfor epoch in range(epochs):\n    prediction = model(inputs)\n    loss = loss_fn(prediction, labels)\n    loss.backward()\n    optimizer.step()"
+      ],
+      "flowDiagram": "Input → Forward pass → Loss → Backpropagation → Weight update",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     }
-  ]
+  ],
+  "metadata": {
+    "provenanceStatus": "legacy-unverified",
+    "licenseStatus": "not-declared",
+    "note": "Original source and content license were not recorded in the repository. Do not treat these records as verified external open data."
+  }
 }

@@ -15,7 +15,40 @@
         "network",
         "layers",
         "protocol"
-      ]
+      ],
+      "id": "networking-001",
+      "category": "Computer Networking",
+      "topic": "OSI Model",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "The OSI model is a seven-layer reference model used to describe network communication.",
+      "explanation": "The OSI model is a seven-layer reference model used to describe network communication.",
+      "keyPoints": [
+        "Layers from bottom to top: Physical, Data Link, Network, Transport, Session, Presentation and Application. Each layer has distinct responsibilities."
+      ],
+      "examples": [
+        "IP routing belongs to the Network layer; TCP operates at the Transport layer."
+      ],
+      "codeExamples": [
+        "# Inspect local network configuration\nip addr\nip route"
+      ],
+      "flowDiagram": "Application → Presentation → Session → Transport → Network → Data Link → Physical",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "TCP and UDP",
@@ -30,7 +63,40 @@
         "transport",
         "port",
         "protocol"
-      ]
+      ],
+      "id": "networking-002",
+      "category": "Computer Networking",
+      "topic": "TCP and UDP",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "TCP is connection-oriented and provides reliable, ordered byte delivery; UDP sends datagrams without TCP's delivery guarantees.",
+      "explanation": "TCP is connection-oriented and provides reliable, ordered byte delivery; UDP sends datagrams without TCP's delivery guarantees.",
+      "keyPoints": [
+        "TCP uses acknowledgements and retransmission. UDP has lower protocol overhead and is useful when applications handle timing or loss themselves."
+      ],
+      "examples": [
+        "Web pages commonly use TCP-based HTTPS; real-time media may use UDP-based transport."
+      ],
+      "codeExamples": [
+        "# Common ports\n# HTTPS: 443/TCP\n# DNS: 53/UDP or TCP"
+      ],
+      "flowDiagram": "Application data → TCP or UDP → IP → Network",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "IP Address and DNS",
@@ -46,7 +112,45 @@
         "ipv6",
         "domain",
         "network"
-      ]
+      ],
+      "id": "networking-003",
+      "category": "Computer Networking",
+      "topic": "IP Address and DNS",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "An IP address identifies a network interface for routing; DNS translates domain names into records such as IP addresses.",
+      "explanation": "An IP address identifies a network interface for routing; DNS translates domain names into records such as IP addresses.",
+      "keyPoints": [
+        "IPv4 uses 32-bit addresses; IPv6 uses 128-bit addresses. DNS records include A, AAAA, CNAME and MX."
+      ],
+      "examples": [
+        "A browser resolves a domain before connecting to the server."
+      ],
+      "codeExamples": [
+        "# Query DNS\nnslookup example.com\n# or\n dig example.com"
+      ],
+      "flowDiagram": "Domain name → DNS resolver → DNS record → IP address → Connection",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     }
-  ]
+  ],
+  "metadata": {
+    "provenanceStatus": "legacy-unverified",
+    "licenseStatus": "not-declared",
+    "note": "Original source and content license were not recorded in the repository. Do not treat these records as verified external open data."
+  }
 }

@@ -1,55 +1,39 @@
 # AI Study Assistant
 
-A modern, responsive **website-only AI Study Assistant** for students.
+A dependency-free, local-first study companion built with HTML, CSS and JavaScript. The app searches its bundled notes in the browser. It does not call a generative AI service, provide unrestricted world knowledge, or use a backend.
 
-## ✨ Features
+## Current verified library
 
-- 🚀 Modern **Get Started** button that opens the study chat
-- 💬 Student-friendly question-and-answer chat interface
-- 📚 Expanded built-in Q&A knowledge base for Python, Java, HTML, CSS, JavaScript, SQL, AI, cybersecurity, networking and general study topics
-- 🔎 Searchable study notes
-- 🎯 Subject cards with **Ask Assistant** buttons
-- 🧠 Randomized interactive quiz with instant answers and score
-- 👤 Student **Login** and **Register** buttons
-- 💾 Demo student profile stored in browser Local Storage
-- 🌙 Dark/Light theme
-- 📱 Responsive design for desktop, tablet and mobile browsers
-- ⚡ No backend, server, database or API key required
+The checked-in subject index contains **9 subject areas and 29 topic records**. The original source and redistribution license for those legacy records were not recorded. They are therefore counted as existing records but **not** as source/license-verified open educational data. See [DATA_SOURCES.md](DATA_SOURCES.md) for details. No million-record or 1,000-subject target is represented as an achieved count.
 
-## 🛠️ Technology
+## Run locally
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Browser Local Storage
+Serve the repository directory using any static web server, then open the local URL. For example:
 
-## 📁 Project Structure
-
-```text
-AI-Study-Assistant/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+```sh
+python3 -m http.server 8000
 ```
 
-## ▶️ How to Run
+Opening `index.html` directly may prevent browsers from fetching the JSON dataset because of local-file origin restrictions.
 
-1. Download or clone this repository.
-2. Open `index.html` in Chrome, Edge, Firefox or another modern browser.
-3. Click **Get Started** to open the study assistant.
-4. Ask questions, search notes, take the quiz, or use the Student Login/Register buttons.
+## Dataset validation, tests and build
 
-You can also open the folder in VS Code and use the Live Server extension for a convenient development preview.
+No third-party dependencies are required. Use Python 3.12 or compatible Python 3:
 
-## 👤 Student Login/Register Note
+```sh
+python3 scripts/validate_dataset.py --json
+python3 -m unittest discover -s tests -v
+python3 scripts/build_static.py --output /tmp/studyai-build
+```
 
-The Login and Register forms are **front-end demo functionality only**. Student details are stored in the browser's Local Storage. There is no real account server, password authentication or database in this website-only version.
+The JSONL ingestion tool refuses records without explicit source, attribution, retrieval date and license metadata. It normalizes IDs, deduplicates exact normalized content and writes actual counts. It does not scrape, invent or paraphrase content. See [DATA_SOURCES.md](DATA_SOURCES.md) before importing material.
 
-## 🤖 About the Chat Assistant
+## Local profile and storage
 
-The assistant currently uses a built-in JavaScript knowledge base with predefined educational answers. It is designed for a college project demonstration and does not call an external AI service. A real AI API can be added later if a backend is introduced.
+There is no online login or account synchronization. Profile and conversation data are stored locally in this browser and may be cleared by the browser or the user. Do not use the demo profile area as secure authentication or store sensitive information in the app.
 
-## 🎓 Project Purpose
+## Architecture and limitations
 
-AI Study Assistant helps students quickly revise concepts, ask common academic questions, read short notes and practice objective questions through a single modern website.
+The assistant classifies a few common request types and retrieves matching bundled records using client-side text matching. Results are bounded by the content present in the local library. When no suitable record is present, the assistant should say so rather than invent facts. This design is intentionally distinct from a general-purpose language model.
+
+The static app has no backend, database, user accounts or third-party AI dependency. Features that require those capabilities must not be described as synchronization, secure identity or unrestricted AI.

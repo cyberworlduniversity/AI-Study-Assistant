@@ -13,7 +13,40 @@
         "algorithm",
         "problem solving",
         "logic"
-      ]
+      ],
+      "id": "computer-science-001",
+      "category": "Computer Science",
+      "topic": "Algorithms",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "A finite sequence of clear steps used to solve a problem.",
+      "explanation": "A finite sequence of clear steps used to solve a problem.",
+      "keyPoints": [
+        "An algorithm has input, processing and output. It should be correct, finite and efficient."
+      ],
+      "examples": [
+        "Find the larger of two numbers: compare A and B, then display the greater value."
+      ],
+      "codeExamples": [
+        "if a > b: print(a)\nelse: print(b)"
+      ],
+      "flowDiagram": "Input → Process → Output",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Data Structures",
@@ -29,7 +62,40 @@
         "queue",
         "tree",
         "graph"
-      ]
+      ],
+      "id": "computer-science-002",
+      "category": "Computer Science",
+      "topic": "Data Structures",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "Ways to organize and store data so it can be accessed and modified efficiently.",
+      "explanation": "Ways to organize and store data so it can be accessed and modified efficiently.",
+      "keyPoints": [
+        "Arrays store indexed items; linked lists connect nodes; stacks use LIFO; queues use FIFO; trees and graphs model relationships."
+      ],
+      "examples": [
+        "A browser's Back action can be modelled using a stack."
+      ],
+      "codeExamples": [
+        "history = []\nhistory.append('page-1')\nhistory.append('page-2')\nprevious = history.pop()"
+      ],
+      "flowDiagram": "Choose structure → Store data → Operate → Retrieve result",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Operating System",
@@ -43,7 +109,40 @@
         "os",
         "process",
         "memory management"
-      ]
+      ],
+      "id": "computer-science-003",
+      "category": "Computer Science",
+      "topic": "Operating System",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "System software that manages hardware and provides services to applications.",
+      "explanation": "System software that manages hardware and provides services to applications.",
+      "keyPoints": [
+        "Core responsibilities include process scheduling, memory management, filesystems, device management and security."
+      ],
+      "examples": [
+        "When two apps run together, the OS schedules CPU time between their processes."
+      ],
+      "codeExamples": [
+        "# shell example\nps   # list running processes\nfree -h  # view memory"
+      ],
+      "flowDiagram": "User → Application → Operating System → Hardware",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Software Development Life Cycle",
@@ -56,7 +155,45 @@
         "sdlc",
         "software life cycle",
         "development cycle"
-      ]
+      ],
+      "id": "computer-science-004",
+      "category": "Computer Science",
+      "topic": "Software Development Life Cycle",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "A structured process for planning, building, testing and maintaining software.",
+      "explanation": "A structured process for planning, building, testing and maintaining software.",
+      "keyPoints": [
+        "Typical phases are requirements, design, implementation, testing, deployment and maintenance. Iterative methods repeat these phases."
+      ],
+      "examples": [
+        "For a student app, gather requirements before designing screens and writing code."
+      ],
+      "codeExamples": [
+        "# Example test-first workflow\n1. Define expected behaviour\n2. Write a test\n3. Implement the feature\n4. Run tests"
+      ],
+      "flowDiagram": "Requirements → Design → Build → Test → Deploy → Maintain",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     }
-  ]
+  ],
+  "metadata": {
+    "provenanceStatus": "legacy-unverified",
+    "licenseStatus": "not-declared",
+    "note": "Original source and content license were not recorded in the repository. Do not treat these records as verified external open data."
+  }
 }

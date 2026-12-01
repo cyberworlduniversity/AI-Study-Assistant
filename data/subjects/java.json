@@ -14,7 +14,40 @@
         "data types",
         "jvm",
         "bytecode"
-      ]
+      ],
+      "id": "java-001",
+      "category": "Java Programming",
+      "topic": "Java Basics and Data Types",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "Java is a class-based, statically typed programming language that runs on the Java Virtual Machine.",
+      "explanation": "Java is a class-based, statically typed programming language that runs on the Java Virtual Machine.",
+      "keyPoints": [
+        "Primitive types include byte, short, int, long, float, double, char and boolean. Reference types include String, arrays and objects."
+      ],
+      "examples": [
+        "Declare an integer and print it."
+      ],
+      "codeExamples": [
+        "public class Main {\n  public static void main(String[] args) {\n    int marks = 90;\n    System.out.println(marks);\n  }\n}"
+      ],
+      "flowDiagram": "Source code → Compiler (javac) → Bytecode → JVM",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Java OOP Concepts",
@@ -33,7 +66,40 @@
         "polymorphism",
         "encapsulation",
         "abstraction"
-      ]
+      ],
+      "id": "java-002",
+      "category": "Java Programming",
+      "topic": "Java OOP Concepts",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "Object-oriented programming organizes software around objects that combine state and behaviour.",
+      "explanation": "Object-oriented programming organizes software around objects that combine state and behaviour.",
+      "keyPoints": [
+        "Encapsulation protects state; inheritance reuses behaviour; polymorphism supports different implementations; abstraction exposes essential features."
+      ],
+      "examples": [
+        "A Car class can contain a speed field and an accelerate method."
+      ],
+      "codeExamples": [
+        "class Car {\n  int speed;\n  void accelerate() { speed += 10; }\n}"
+      ],
+      "flowDiagram": "Class → Object → Methods and fields → Interaction",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Java Exception Handling",
@@ -47,7 +113,45 @@
         "exception",
         "try catch",
         "finally"
-      ]
+      ],
+      "id": "java-003",
+      "category": "Java Programming",
+      "topic": "Java Exception Handling",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "Exceptions represent abnormal conditions that interrupt normal program flow.",
+      "explanation": "Exceptions represent abnormal conditions that interrupt normal program flow.",
+      "keyPoints": [
+        "Use try/catch to handle exceptions, finally for cleanup, and throw/throws to signal exceptional conditions. Catch specific exceptions."
+      ],
+      "examples": [
+        "Handle division by zero."
+      ],
+      "codeExamples": [
+        "try {\n  int result = 10 / value;\n} catch (ArithmeticException ex) {\n  System.out.println(\"Cannot divide by zero\");\n}"
+      ],
+      "flowDiagram": "Risky operation → Exception → Matching catch → Recovery",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     }
-  ]
+  ],
+  "metadata": {
+    "provenanceStatus": "legacy-unverified",
+    "licenseStatus": "not-declared",
+    "note": "Original source and content license were not recorded in the repository. Do not treat these records as verified external open data."
+  }
 }

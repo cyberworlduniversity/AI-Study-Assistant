@@ -15,7 +15,40 @@
         "database management",
         "table",
         "sql"
-      ]
+      ],
+      "id": "database-management-001",
+      "category": "Database Management",
+      "topic": "DBMS Fundamentals",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "A Database Management System stores, organizes, retrieves and protects structured data.",
+      "explanation": "A Database Management System stores, organizes, retrieves and protects structured data.",
+      "keyPoints": [
+        "A DBMS supports schemas, queries, transactions, concurrency, access control and backup. Relational databases organize data into tables."
+      ],
+      "examples": [
+        "A college system may store students, courses and enrolments in related tables."
+      ],
+      "codeExamples": [
+        "CREATE TABLE Students (\n  student_id INT PRIMARY KEY,\n  name VARCHAR(100) NOT NULL\n);"
+      ],
+      "flowDiagram": "Application → SQL query → DBMS → Database → Result",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "SQL SELECT and Filtering",
@@ -30,7 +63,40 @@
         "where",
         "query",
         "filter"
-      ]
+      ],
+      "id": "database-management-002",
+      "category": "Database Management",
+      "topic": "SQL SELECT and Filtering",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "SELECT retrieves columns from one or more tables; WHERE filters rows by a condition.",
+      "explanation": "SELECT retrieves columns from one or more tables; WHERE filters rows by a condition.",
+      "keyPoints": [
+        "Use ORDER BY to sort, GROUP BY to aggregate, HAVING to filter groups and LIMIT to cap results. Avoid SELECT * when only specific columns are needed."
+      ],
+      "examples": [
+        "Find students with marks above 80."
+      ],
+      "codeExamples": [
+        "SELECT name, marks\nFROM Students\nWHERE marks > 80\nORDER BY marks DESC;"
+      ],
+      "flowDiagram": "SELECT columns → FROM table → WHERE filter → ORDER BY → Result",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     },
     {
       "title": "Primary Key and Foreign Key",
@@ -45,7 +111,45 @@
         "relational",
         "constraint",
         "sql"
-      ]
+      ],
+      "id": "database-management-003",
+      "category": "Database Management",
+      "topic": "Primary Key and Foreign Key",
+      "subtopic": "",
+      "language": "en",
+      "difficulty": "unspecified",
+      "definition": "A primary key uniquely identifies each row; a foreign key links rows between tables.",
+      "explanation": "A primary key uniquely identifies each row; a foreign key links rows between tables.",
+      "keyPoints": [
+        "Primary keys must be unique and non-null. Foreign keys enforce referential integrity. A table has one primary-key constraint, which may contain multiple columns."
+      ],
+      "examples": [
+        "Each enrolment references an existing student."
+      ],
+      "codeExamples": [
+        "CREATE TABLE Enrolments (\n  enrolment_id INT PRIMARY KEY,\n  student_id INT,\n  FOREIGN KEY (student_id) REFERENCES Students(student_id)\n);"
+      ],
+      "flowDiagram": "Parent primary key → Referencing foreign key → Relationship integrity",
+      "relatedConcepts": [],
+      "questions": [],
+      "answers": [],
+      "source": {
+        "kind": "legacy-project-note",
+        "title": "Original repository record; source not recorded",
+        "url": null,
+        "attribution": null,
+        "retrievedOn": null
+      },
+      "license": {
+        "id": "UNDECLARED",
+        "url": null,
+        "status": "Not stated in the original repository; redistribution rights are unverified"
+      }
     }
-  ]
+  ],
+  "metadata": {
+    "provenanceStatus": "legacy-unverified",
+    "licenseStatus": "not-declared",
+    "note": "Original source and content license were not recorded in the repository. Do not treat these records as verified external open data."
+  }
 }
