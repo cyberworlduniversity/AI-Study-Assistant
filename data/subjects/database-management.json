@@ -1,0 +1,51 @@
+{
+  "slug": "database-management",
+  "name": "Database Management",
+  "topics": [
+    {
+      "title": "DBMS Fundamentals",
+      "summary": "A Database Management System stores, organizes, retrieves and protects structured data.",
+      "points": "A DBMS supports schemas, queries, transactions, concurrency, access control and backup. Relational databases organize data into tables.",
+      "flow": "Application → SQL query → DBMS → Database → Result",
+      "example": "A college system may store students, courses and enrolments in related tables.",
+      "code": "CREATE TABLE Students (\n  student_id INT PRIMARY KEY,\n  name VARCHAR(100) NOT NULL\n);",
+      "keywords": [
+        "dbms",
+        "database",
+        "database management",
+        "table",
+        "sql"
+      ]
+    },
+    {
+      "title": "SQL SELECT and Filtering",
+      "summary": "SELECT retrieves columns from one or more tables; WHERE filters rows by a condition.",
+      "points": "Use ORDER BY to sort, GROUP BY to aggregate, HAVING to filter groups and LIMIT to cap results. Avoid SELECT * when only specific columns are needed.",
+      "flow": "SELECT columns → FROM table → WHERE filter → ORDER BY → Result",
+      "example": "Find students with marks above 80.",
+      "code": "SELECT name, marks\nFROM Students\nWHERE marks > 80\nORDER BY marks DESC;",
+      "keywords": [
+        "sql",
+        "select",
+        "where",
+        "query",
+        "filter"
+      ]
+    },
+    {
+      "title": "Primary Key and Foreign Key",
+      "summary": "A primary key uniquely identifies each row; a foreign key links rows between tables.",
+      "points": "Primary keys must be unique and non-null. Foreign keys enforce referential integrity. A table has one primary-key constraint, which may contain multiple columns.",
+      "flow": "Parent primary key → Referencing foreign key → Relationship integrity",
+      "example": "Each enrolment references an existing student.",
+      "code": "CREATE TABLE Enrolments (\n  enrolment_id INT PRIMARY KEY,\n  student_id INT,\n  FOREIGN KEY (student_id) REFERENCES Students(student_id)\n);",
+      "keywords": [
+        "primary key",
+        "foreign key",
+        "relational",
+        "constraint",
+        "sql"
+      ]
+    }
+  ]
+}
