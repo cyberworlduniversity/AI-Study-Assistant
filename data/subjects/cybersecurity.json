@@ -1,0 +1,52 @@
+{
+  "slug": "cybersecurity",
+  "name": "Cybersecurity",
+  "topics": [
+    {
+      "title": "CIA Triad",
+      "summary": "The CIA triad is a foundational model for information security: Confidentiality, Integrity and Availability.",
+      "points": "Confidentiality limits unauthorized disclosure. Integrity prevents unauthorized changes. Availability ensures authorized users can access systems when needed.",
+      "flow": "Asset → Threat → Security control → CIA objective",
+      "example": "Encryption supports confidentiality; hashes and signatures help verify integrity; backups support availability.",
+      "code": "# Example integrity check\nsha256sum important-file.txt",
+      "keywords": [
+        "cybersecurity",
+        "cia",
+        "confidentiality",
+        "integrity",
+        "availability",
+        "security"
+      ]
+    },
+    {
+      "title": "Phishing and Social Engineering",
+      "summary": "Phishing is a deceptive message designed to make a person reveal information, open a malicious link or perform an unsafe action.",
+      "points": "Warning signs include urgency, unexpected attachments, mismatched domains, unusual payment requests and credential prompts. Verify using a trusted channel.",
+      "flow": "Unexpected message → Inspect sender and link → Verify independently → Report or delete",
+      "example": "If a message asks for an urgent password reset, open the service's official app or typed address instead of its link.",
+      "code": "# Defensive checklist\n1. Verify the sender\n2. Inspect the real link destination\n3. Never share one-time codes\n4. Report suspicious messages",
+      "keywords": [
+        "phishing",
+        "social engineering",
+        "email security",
+        "scam"
+      ]
+    },
+    {
+      "title": "Authentication and Multi-Factor Authentication",
+      "summary": "Authentication verifies who a user is; authorization determines what that user is allowed to do.",
+      "points": "Use unique passwords, password managers, MFA and phishing-resistant passkeys where available. Apply least privilege and revoke lost sessions.",
+      "flow": "User → Credential check → MFA challenge → Authenticated session",
+      "example": "A password plus a security key provides two different authentication factors.",
+      "code": "# Security practice\nUse a unique password and enable MFA\nNever share OTPs or recovery codes",
+      "keywords": [
+        "authentication",
+        "mfa",
+        "2fa",
+        "password",
+        "authorization",
+        "passkey"
+      ]
+    }
+  ]
+}
