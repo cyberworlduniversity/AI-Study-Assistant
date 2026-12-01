@@ -1,0 +1,52 @@
+{
+  "slug": "networking",
+  "name": "Computer Networking",
+  "topics": [
+    {
+      "title": "OSI Model",
+      "summary": "The OSI model is a seven-layer reference model used to describe network communication.",
+      "points": "Layers from bottom to top: Physical, Data Link, Network, Transport, Session, Presentation and Application. Each layer has distinct responsibilities.",
+      "flow": "Application → Presentation → Session → Transport → Network → Data Link → Physical",
+      "example": "IP routing belongs to the Network layer; TCP operates at the Transport layer.",
+      "code": "# Inspect local network configuration\nip addr\nip route",
+      "keywords": [
+        "osi",
+        "networking",
+        "network",
+        "layers",
+        "protocol"
+      ]
+    },
+    {
+      "title": "TCP and UDP",
+      "summary": "TCP is connection-oriented and provides reliable, ordered byte delivery; UDP sends datagrams without TCP's delivery guarantees.",
+      "points": "TCP uses acknowledgements and retransmission. UDP has lower protocol overhead and is useful when applications handle timing or loss themselves.",
+      "flow": "Application data → TCP or UDP → IP → Network",
+      "example": "Web pages commonly use TCP-based HTTPS; real-time media may use UDP-based transport.",
+      "code": "# Common ports\n# HTTPS: 443/TCP\n# DNS: 53/UDP or TCP",
+      "keywords": [
+        "tcp",
+        "udp",
+        "transport",
+        "port",
+        "protocol"
+      ]
+    },
+    {
+      "title": "IP Address and DNS",
+      "summary": "An IP address identifies a network interface for routing; DNS translates domain names into records such as IP addresses.",
+      "points": "IPv4 uses 32-bit addresses; IPv6 uses 128-bit addresses. DNS records include A, AAAA, CNAME and MX.",
+      "flow": "Domain name → DNS resolver → DNS record → IP address → Connection",
+      "example": "A browser resolves a domain before connecting to the server.",
+      "code": "# Query DNS\nnslookup example.com\n# or\n dig example.com",
+      "keywords": [
+        "ip address",
+        "dns",
+        "ipv4",
+        "ipv6",
+        "domain",
+        "network"
+      ]
+    }
+  ]
+}
