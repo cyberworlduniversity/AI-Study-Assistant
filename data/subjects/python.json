@@ -1,0 +1,71 @@
+{
+  "slug": "python",
+  "name": "Python Programming",
+  "topics": [
+    {
+      "title": "Python Variables and Data Types",
+      "summary": "A variable is a name that refers to a value; Python determines its type at runtime.",
+      "points": "Common types: int, float, str, bool, list, tuple, set and dict. Use descriptive names and suitable types.",
+      "flow": "Assign value → Python object → Use in expression → Result",
+      "example": "Store a student's name and marks, then calculate the average.",
+      "code": "name = 'Anu'\nmarks = [80, 90, 85]\naverage = sum(marks) / len(marks)\nprint(name, average)",
+      "keywords": [
+        "python",
+        "variable",
+        "data type",
+        "int",
+        "float",
+        "string",
+        "list"
+      ]
+    },
+    {
+      "title": "Python Conditions and Loops",
+      "summary": "Conditions choose which code runs; loops repeat a block of code.",
+      "points": "if/elif/else handle decisions. for iterates over items. while repeats while a condition remains true. Avoid infinite loops.",
+      "flow": "Start → Check condition → Run block → Repeat or Exit",
+      "example": "Print numbers from one to five using a for loop.",
+      "code": "for number in range(1, 6):\n    print(number)",
+      "keywords": [
+        "python",
+        "if",
+        "else",
+        "loop",
+        "for loop",
+        "while loop",
+        "iteration"
+      ]
+    },
+    {
+      "title": "Python Functions",
+      "summary": "A function is a reusable block of code defined with def.",
+      "points": "Functions can accept parameters, return values and keep programs modular. Use clear names and small responsibilities.",
+      "flow": "Call function → Pass arguments → Execute body → Return result",
+      "example": "A function that adds two numbers.",
+      "code": "def add(a, b):\n    return a + b\n\nprint(add(4, 6))",
+      "keywords": [
+        "python",
+        "function",
+        "def",
+        "parameter",
+        "return"
+      ]
+    },
+    {
+      "title": "Python File Handling and Exceptions",
+      "summary": "File handling reads or writes persistent data; exceptions let a program respond to runtime errors.",
+      "points": "Use with open(...) to close files safely. Common modes include r, w and a. Handle expected errors with try/except.",
+      "flow": "Open → Read or Write → Handle errors → Close",
+      "example": "Read a text file safely.",
+      "code": "try:\n    with open('notes.txt', 'r', encoding='utf-8') as file:\n        text = file.read()\n    print(text)\nexcept FileNotFoundError:\n    print('File not found')",
+      "keywords": [
+        "python",
+        "file handling",
+        "exception",
+        "try",
+        "except",
+        "open file"
+      ]
+    }
+  ]
+}
