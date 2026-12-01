@@ -31,7 +31,8 @@ Legend: `[x]` verified complete for this repository change; `[~]` partial; `[ ]`
 - [ ] Comprehensive accessibility/security audit, CSP hardening and full assistive-technology testing.
 
 ## Build, verification and deployment
-- [x] Add reproducible Python/Node dataset/search tests, static build check and GitHub Actions CI. Latest local runs: 6 Python tests and 4 Node tests passed; dataset validation and static build passed; `node --check` and `git diff --check` passed.
-- [~] Chromium interaction smoke tests exercised chat creation, history search/rename/pinning, settings, mobile navigation and import sanitization. There were no recorded uncaught page exceptions in the completed checks; a full interaction suite is not claimed.
-- [ ] Push and verify the existing GitHub-to-Vercel auto-deploy workflow. No Vercel credentials or domain changes are used.
-- [ ] Final report must state repository/SHA, confirmed deployment URL/status, actual record and subject counts, tests, limitations and domain/deployment blockers.
+- [x] Add reproducible Python/Node dataset/search tests, static build check and GitHub Actions CI. Local runs: 6 Python tests and 4 Node tests passed; dataset validation, static build, `node --check` and `git diff --check` passed.
+- [x] Chromium smoke tests checked 320, 360, 375, 390, 412 and 430 CSS-pixel widths with no horizontal overflow, plus chat creation, history search/pinning, settings and import sanitization. The tested page reported no uncaught runtime exceptions.
+- [x] Push to `origin/main`; the GitHub Actions workflow succeeded for commit `2d9f0dea3dc67b7a639b0c5656b19e4d79761e01`. The existing Vercel production hostname returned HTTP 200 and served the updated app scripts after the push.
+- [~] No Vercel credentials or domain changes were used. `https://ai-study-assistant.vercel.app` returns HTTP 200 but serves a different app titled “Purr-fessor: AI Cat Teaching Assistant”; it was left untouched as requested. The Study Assistant remains at `https://ai-study-assistant-nu-plum.vercel.app`.
+- [x] Final report includes repository/SHA, production result, actual counts, tests and limitations.
