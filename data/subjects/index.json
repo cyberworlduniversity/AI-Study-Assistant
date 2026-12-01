@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "computer-science",
+    "name": "Computer Science",
+    "file": "data/subjects/computer-science.json",
+    "count": 4
+  },
+  {
+    "slug": "python",
+    "name": "Python Programming",
+    "file": "data/subjects/python.json",
+    "count": 4
+  },
+  {
+    "slug": "java",
+    "name": "Java Programming",
+    "file": "data/subjects/java.json",
+    "count": 3
+  },
+  {
+    "slug": "web-development",
+    "name": "Web Development",
+    "file": "data/subjects/web-development.json",
+    "count": 3
+  },
+  {
+    "slug": "database-management",
+    "name": "Database Management",
+    "file": "data/subjects/database-management.json",
+    "count": 3
+  },
+  {
+    "slug": "cybersecurity",
+    "name": "Cybersecurity",
+    "file": "data/subjects/cybersecurity.json",
+    "count": 3
+  },
+  {
+    "slug": "networking",
+    "name": "Computer Networking",
+    "file": "data/subjects/networking.json",
+    "count": 3
+  },
+  {
+    "slug": "mathematics",
+    "name": "Mathematics",
+    "file": "data/subjects/mathematics.json",
+    "count": 3
+  },
+  {
+    "slug": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "file": "data/subjects/artificial-intelligence.json",
+    "count": 3
+  }
+]
