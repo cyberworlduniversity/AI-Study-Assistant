@@ -1,0 +1,62 @@
+{
+  "slug": "computer-science",
+  "name": "Computer Science",
+  "topics": [
+    {
+      "title": "Algorithms",
+      "summary": "A finite sequence of clear steps used to solve a problem.",
+      "points": "An algorithm has input, processing and output. It should be correct, finite and efficient.",
+      "flow": "Input → Process → Output",
+      "example": "Find the larger of two numbers: compare A and B, then display the greater value.",
+      "code": "if a > b: print(a)\nelse: print(b)",
+      "keywords": [
+        "algorithm",
+        "problem solving",
+        "logic"
+      ]
+    },
+    {
+      "title": "Data Structures",
+      "summary": "Ways to organize and store data so it can be accessed and modified efficiently.",
+      "points": "Arrays store indexed items; linked lists connect nodes; stacks use LIFO; queues use FIFO; trees and graphs model relationships.",
+      "flow": "Choose structure → Store data → Operate → Retrieve result",
+      "example": "A browser's Back action can be modelled using a stack.",
+      "code": "history = []\nhistory.append('page-1')\nhistory.append('page-2')\nprevious = history.pop()",
+      "keywords": [
+        "data structure",
+        "array",
+        "stack",
+        "queue",
+        "tree",
+        "graph"
+      ]
+    },
+    {
+      "title": "Operating System",
+      "summary": "System software that manages hardware and provides services to applications.",
+      "points": "Core responsibilities include process scheduling, memory management, filesystems, device management and security.",
+      "flow": "User → Application → Operating System → Hardware",
+      "example": "When two apps run together, the OS schedules CPU time between their processes.",
+      "code": "# shell example\nps   # list running processes\nfree -h  # view memory",
+      "keywords": [
+        "operating system",
+        "os",
+        "process",
+        "memory management"
+      ]
+    },
+    {
+      "title": "Software Development Life Cycle",
+      "summary": "A structured process for planning, building, testing and maintaining software.",
+      "points": "Typical phases are requirements, design, implementation, testing, deployment and maintenance. Iterative methods repeat these phases.",
+      "flow": "Requirements → Design → Build → Test → Deploy → Maintain",
+      "example": "For a student app, gather requirements before designing screens and writing code.",
+      "code": "# Example test-first workflow\n1. Define expected behaviour\n2. Write a test\n3. Implement the feature\n4. Run tests",
+      "keywords": [
+        "sdlc",
+        "software life cycle",
+        "development cycle"
+      ]
+    }
+  ]
+}
