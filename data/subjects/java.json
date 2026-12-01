@@ -1,0 +1,53 @@
+{
+  "slug": "java",
+  "name": "Java Programming",
+  "topics": [
+    {
+      "title": "Java Basics and Data Types",
+      "summary": "Java is a class-based, statically typed programming language that runs on the Java Virtual Machine.",
+      "points": "Primitive types include byte, short, int, long, float, double, char and boolean. Reference types include String, arrays and objects.",
+      "flow": "Source code → Compiler (javac) → Bytecode → JVM",
+      "example": "Declare an integer and print it.",
+      "code": "public class Main {\n  public static void main(String[] args) {\n    int marks = 90;\n    System.out.println(marks);\n  }\n}",
+      "keywords": [
+        "java",
+        "data types",
+        "jvm",
+        "bytecode"
+      ]
+    },
+    {
+      "title": "Java OOP Concepts",
+      "summary": "Object-oriented programming organizes software around objects that combine state and behaviour.",
+      "points": "Encapsulation protects state; inheritance reuses behaviour; polymorphism supports different implementations; abstraction exposes essential features.",
+      "flow": "Class → Object → Methods and fields → Interaction",
+      "example": "A Car class can contain a speed field and an accelerate method.",
+      "code": "class Car {\n  int speed;\n  void accelerate() { speed += 10; }\n}",
+      "keywords": [
+        "java",
+        "oops",
+        "oop",
+        "class",
+        "object",
+        "inheritance",
+        "polymorphism",
+        "encapsulation",
+        "abstraction"
+      ]
+    },
+    {
+      "title": "Java Exception Handling",
+      "summary": "Exceptions represent abnormal conditions that interrupt normal program flow.",
+      "points": "Use try/catch to handle exceptions, finally for cleanup, and throw/throws to signal exceptional conditions. Catch specific exceptions.",
+      "flow": "Risky operation → Exception → Matching catch → Recovery",
+      "example": "Handle division by zero.",
+      "code": "try {\n  int result = 10 / value;\n} catch (ArithmeticException ex) {\n  System.out.println(\"Cannot divide by zero\");\n}",
+      "keywords": [
+        "java",
+        "exception",
+        "try catch",
+        "finally"
+      ]
+    }
+  ]
+}
