@@ -1,45 +1,9 @@
-const $=id=>document.getElementById(id);
-let library=[],activeSubject="all";
-const grid=$("resultsGrid"),query=$("query");
-function esc(v){return String(v||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
-function tokens(s){return s.toLowerCase().split(/[^a-z0-9+#]+/).filter(x=>x.length>1);}
-function renderChips(){
- const box=$("subjectChips");box.innerHTML="";
- [{slug:"all",name:"All subjects"},...library.map(x=>({slug:x.slug,name:x.name}))].forEach(s=>{
-  const b=document.createElement("button");b.className="chip"+(activeSubject===s.slug?" active":"");b.textContent=s.name;
-  b.onclick=()=>{activeSubject=s.slug;renderChips();runSearch();};box.append(b);
- });
-}
-function card(t,subject){
- const points=t.points.split(/(?<=[.!?])\s+/).filter(Boolean).map(x=>"<li>"+esc(x)+"</li>").join("");
- return '<article class="card"><div class="card-top"><span class="tag">'+esc(subject)+'</span><span class="level">STUDY NOTE</span></div><h3>'+esc(t.title)+'</h3><p>'+esc(t.summary)+'</p><div class="section-label">KEY POINTS</div><ul>'+points+'</ul><div class="section-label">FLOW DIAGRAM</div><div class="flow">'+esc(t.flow)+'</div><div class="section-label">EXAMPLE</div><div class="example">'+esc(t.example)+'</div><div class="section-label">PROGRAM / COMMAND</div><pre class="code">'+esc(t.code)+'</pre></article>';
-}
-function runSearch(){
- const q=query.value.trim(),terms=tokens(q);let found=[];
- library.filter(s=>activeSubject==="all"||s.slug===activeSubject).forEach(s=>s.topics.forEach(t=>{
-  const hay=(t.title+" "+t.summary+" "+t.points+" "+t.keywords.join(" ")).toLowerCase();let score=0;
-  terms.forEach(w=>{if(t.title.toLowerCase().includes(w))score+=5;if(t.keywords.some(k=>k.toLowerCase().includes(w)))score+=4;if(t.summary.toLowerCase().includes(w))score+=2;if(t.points.toLowerCase().includes(w))score+=1;});
-  if(!terms.length||score>0)found.push({t,subject:s.name,score});
- }));
- found.sort((a,b)=>b.score-a.score);found=found.slice(0,24);
- $("resultTitle").textContent=q?'Search results for "'+q+'"':(activeSubject==="all"?"Explore subjects":library.find(s=>s.slug===activeSubject)?.name||"Study topics");
- $("resultCount").textContent=found.length+" topics";
- if(!found.length){grid.innerHTML='<div class="empty"><span>⌕</span><b>No matching data found</b><p>Try a subject name or a shorter topic keyword. This library returns stored study data only.</p></div>';return;}
- grid.innerHTML=found.map(x=>card(x.t,x.subject)).join("");
-}
-async function init(){
- try{
-  const r=await fetch("data/subjects/index.json");if(!r.ok)throw Error("Index file unavailable");
-  const manifest=await r.json();
-  library=await Promise.all(manifest.map(async s=>{const res=await fetch(s.file);if(!res.ok)throw Error("Could not load "+s.name);return res.json();}));
-  $("libraryState").textContent="● "+library.length+" subject folders";
-  $("dataStatus").textContent=library.reduce((n,s)=>n+s.topics.length,0)+" topics loaded";
-  renderChips();runSearch();
- }catch(e){
-  $("libraryState").textContent="Library load failed";$("dataStatus").textContent="Check data files";
-  grid.innerHTML='<div class="empty"><b>Study data could not be loaded</b><p>'+esc(e.message)+'</p></div>';
- }
-}
-$("searchForm").addEventListener("submit",e=>{e.preventDefault();runSearch();});
-query.addEventListener("input",()=>{if(query.value.trim().length===0)runSearch();});
-init();
+const $=id=>document.getElementById(id);let library=[],activeSubject="all",definitionMode="medium";const grid=$("resultsGrid"),query=$("query");
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function words(s){return String(s||"").toLocaleLowerCase().normalize("NFKC").split(/[^\p{L}\p{N}+#.]+/u).filter(x=>x.length>1);}
+function renderSubjects(){const box=$("subjectChips");box.innerHTML="";[{slug:"all",name:"All subjects"},...library.map(s=>({slug:s.slug,name:s.name}))].forEach(s=>{const b=document.createElement("button");b.type="button";b.className="subject-chip"+(activeSubject===s.slug?" active":"");b.textContent=s.name;b.onclick=()=>{activeSubject=s.slug;renderSubjects();search();};box.append(b);});}
+function points(t){return String(t.points||"").split(/(?<=[.!?])\s+/).filter(Boolean);}
+function card(t,subject,i){return '<article class="study-card"><div class="card-meta"><span class="subject-tag">'+esc(subject)+'</span><span class="card-index">TOPIC '+String(i+1).padStart(2,"0")+'</span></div><h3>'+esc(t.title)+'</h3><p class="definition">'+esc(t.summary)+'</p><div class="detail-block"><div class="detail-label">KEY POINTS</div><ul>'+points(t).map(p=>'<li>'+esc(p)+'</li>').join("")+'</ul></div><div class="detail-block"><div class="detail-label">FLOW DIAGRAM</div><div class="flow-box">'+esc(t.flow||"Concept → Process → Result")+'</div></div><div class="detail-block"><div class="detail-label">EXAMPLE</div><div class="example-box">'+esc(t.example||"No example stored for this topic yet.")+'</div></div><div class="detail-block"><div class="detail-label">PROGRAM / CODE</div><pre class="code-box">'+esc(t.code||"No program stored for this topic yet.")+'</pre></div></article>';}
+function search(){const q=query.value.trim(),terms=words(q);let found=[];library.filter(s=>activeSubject==="all"||s.slug===activeSubject).forEach(s=>s.topics.forEach(t=>{const title=(t.title||"").toLocaleLowerCase(),kw=(t.keywords||[]).join(" ").toLocaleLowerCase(),body=[t.summary,t.points,t.example,t.flow].join(" ").toLocaleLowerCase();let score=0;terms.forEach(w=>{if(title.includes(w))score+=8;if(kw.includes(w))score+=5;if(body.includes(w))score+=2;if(s.name.toLocaleLowerCase().includes(w))score+=3;});if(!terms.length||score>0)found.push({t,subject:s.name,score});}));found.sort((a,b)=>b.score-a.score);found=found.slice(0,20);$("resultTitle").textContent=q?'Results for “'+q+'”':activeSubject==="all"?"Explore all topics":library.find(s=>s.slug===activeSubject)?.name||"Study topics";$("resultCount").textContent=found.length+" topics";if(!found.length){grid.innerHTML='<div class="empty-card"><h3>No matching topic in the local library</h3><p>This frontend-only version searches its bundled study notes. Try another keyword or subject.</p></div>';return;}grid.innerHTML=found.map((x,i)=>card(x.t,x.subject,i)).join("");$("answerSection").scrollIntoView({behavior:"smooth",block:"start"});}
+async function init(){try{const r=await fetch("data/subjects/index.json");if(!r.ok)throw Error("Subject index unavailable");const manifest=await r.json();library=await Promise.all(manifest.map(async s=>{const res=await fetch(s.file);if(!res.ok)throw Error("Unable to load "+s.name);return res.json();}));const total=library.reduce((n,s)=>n+s.topics.length,0);$("libraryState").textContent=library.length+" subject areas";$("topicCount").textContent=total+" study topics";$("dataStatus").textContent=total+" topics ready";renderSubjects();search();}catch(e){$("libraryState").textContent="Library unavailable";$("topicCount").textContent="0 topics";$("dataStatus").textContent="Data loading error";grid.innerHTML='<div class="empty-card"><h3>Study library could not load</h3><p>'+esc(e.message)+'</p></div>';}}
+$("searchForm").addEventListener("submit",e=>{e.preventDefault();search();});document.querySelectorAll("[data-query]").forEach(b=>b.addEventListener("click",()=>{query.value=b.dataset.query;search();}));query.addEventListener("keydown",e=>{if(e.key==="Escape"){query.value="";search();}});init();
