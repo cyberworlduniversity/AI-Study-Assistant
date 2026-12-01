@@ -1,5 +1,5 @@
 const $=id=>document.getElementById(id);let library=[],allTopics=[],busy=false,sessions=[],activeId=null;
-const messages=$("messages"),query=$("query"),thinking=$("thinking"),STORE="studyai_conversations_v2";
+const messages=$("messages"),query=$("query"),thinking=$("thinking"),STORE="studyai_conversations_v2",PROFILE="studyai_profile_v1";
 function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function tokens(s){return String(s||"").toLocaleLowerCase().normalize("NFKC").split(/[^\p{L}\p{N}+#.]+/u).filter(w=>w.length>1);}
 function newId(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7);}
@@ -38,7 +38,7 @@ function closeSidebar(){$("sidebar").classList.remove("open");$("sidebarScrim").
 function openSidebar(){$("sidebar").classList.add("open");$("sidebarScrim").classList.remove("hidden");}
 async function submitQuestion(value){const text=String(value||"").trim();if(!text||busy)return;busy=true;if(!activeId)startNewChat();$("suggestions").classList.add("hidden");addUser(text);query.value="";thinking.classList.remove("hidden");messages.scrollTop=messages.scrollHeight;await new Promise(r=>setTimeout(r,650));const terms=tokens(text);let ranked=allTopics.map(x=>({topic:x.topic,subject:x.subject,score:scoreTopic(x.topic,x.subject,terms)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score);thinking.classList.add("hidden");showAnswer(ranked,text);busy=false;query.focus();}
 async function init(){try{const response=await fetch("data/subjects/index.json");if(!response.ok)throw Error("Could not load subject index");const manifest=await response.json();library=await Promise.all(manifest.map(async item=>{const r=await fetch(item.file);if(!r.ok)throw Error("Could not load "+item.name);return r.json();}));allTopics=library.flatMap(s=>s.topics.map(topic=>({topic,subject:s.name})));$("libraryState").textContent=library.length+" subject areas";$("dataStatus").textContent=allTopics.length+" local records · "+library.length+" subject areas";renderSubjects();}catch(e){$("libraryState").textContent="Library unavailable";$("dataStatus").textContent="Could not load local dataset";console.error(e);}
-try{sessions=JSON.parse(localStorage.getItem(STORE)||"[]");if(!Array.isArray(sessions))sessions=[];}catch(e){sessions=[];}if(sessions.length)openSession(sessions.sort((a,b)=>b.updated-a.updated)[0].id);else startNewChat();renderHistory();}
+try{sessions=JSON.parse(localStorage.getItem(STORE)||"[]");if(!Array.isArray(sessions))sessions=[];}catch(e){sessions=[];}// Always start with a clean conversation on a fresh page load; keep older chats in history.\nstartNewChat();loadProfile();renderHistory();}
 $("chatForm").addEventListener("submit",e=>{e.preventDefault();submitQuestion(query.value);});
 $("suggestions").addEventListener("click",e=>{const b=e.target.closest("[data-prompt]");if(b)submitQuestion(b.dataset.prompt);});
 $("newChat").onclick=startNewChat;$("newChatTop").onclick=startNewChat;
@@ -46,3 +46,12 @@ $("clearHistory").onclick=()=>{if(!confirm("Delete all saved conversations on th
 $("menuToggle").onclick=openSidebar;$("sidebarScrim").onclick=closeSidebar;
 $("subjectToggle").onclick=()=>$("subjectDrawer").classList.toggle("hidden");$("subjectToggleMobile").onclick=()=>$("subjectDrawer").classList.toggle("hidden");$("closeSubjects").onclick=()=>$("subjectDrawer").classList.add("hidden");
 init();
+function loadProfile(){try{const p=JSON.parse(localStorage.getItem(PROFILE)||"{}");$("profileName").value=p.name||"";}catch(e){$("profileName").value="";}}
+function openSettings(){$("settingsBackdrop").classList.remove("hidden");loadProfile();}
+function closeSettings(){$("settingsBackdrop").classList.add("hidden");}
+$("settingsOpen").addEventListener("click",openSettings);
+$("settingsClose").addEventListener("click",closeSettings);
+$("settingsBackdrop").addEventListener("click",e=>{if(e.target===$("settingsBackdrop"))closeSettings();});
+$("settingsSave").addEventListener("click",()=>{const profile={name:$("profileName").value.trim().slice(0,40)};localStorage.setItem(PROFILE,JSON.stringify(profile));closeSettings();});
+$("exportChats").addEventListener("click",()=>{const blob=new Blob([JSON.stringify({exportedAt:new Date().toISOString(),conversations:sessions},null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="studyai-chat-history.json";a.click();URL.revokeObjectURL(url);});
+$("clearChatsSettings").addEventListener("click",()=>{if(!confirm("Delete all saved conversations on this device? This cannot be undone."))return;sessions=[];localStorage.removeItem(STORE);startNewChat();renderHistory();closeSettings();});
