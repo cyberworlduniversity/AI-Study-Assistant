@@ -1,0 +1,49 @@
+{
+  "slug": "artificial-intelligence",
+  "name": "Artificial Intelligence",
+  "topics": [
+    {
+      "title": "Artificial Intelligence Basics",
+      "summary": "Artificial Intelligence is the field of building systems that perform tasks associated with human intelligence, such as language processing, perception and prediction.",
+      "points": "AI is a broad field. Machine learning learns patterns from data; deep learning uses multi-layer neural networks; generative AI produces content based on learned patterns.",
+      "flow": "Input → Model or rules → Inference → Output → Evaluation",
+      "example": "A spam filter predicts whether an incoming message is spam.",
+      "code": "# Conceptual classification\nfeatures = [\"sender\", \"subject\", \"message text\"]\nmodel_prediction = \"spam or not spam\"",
+      "keywords": [
+        "artificial intelligence",
+        "ai",
+        "intelligence",
+        "generative ai"
+      ]
+    },
+    {
+      "title": "Machine Learning Types",
+      "summary": "Machine learning systems learn patterns from examples or interaction rather than relying only on hand-written rules.",
+      "points": "Supervised learning uses labelled examples; unsupervised learning finds structure in unlabelled data; reinforcement learning learns through rewards and penalties.",
+      "flow": "Data → Prepare → Train → Validate → Evaluate → Predict",
+      "example": "A model trained on labelled email examples can classify new emails.",
+      "code": "# Typical ML workflow\n# 1. Split data\n# 2. Train model\n# 3. Evaluate on unseen data",
+      "keywords": [
+        "machine learning",
+        "supervised",
+        "unsupervised",
+        "reinforcement learning",
+        "ml"
+      ]
+    },
+    {
+      "title": "Neural Networks",
+      "summary": "A neural network is a model made of connected computational units arranged in layers; it learns by adjusting weights.",
+      "points": "A basic network includes input, hidden and output layers. Training commonly uses a loss function, backpropagation and an optimizer.",
+      "flow": "Input → Forward pass → Loss → Backpropagation → Weight update",
+      "example": "A small neural network can learn to classify simple numeric patterns.",
+      "code": "# Pseudocode\nfor epoch in range(epochs):\n    prediction = model(inputs)\n    loss = loss_fn(prediction, labels)\n    loss.backward()\n    optimizer.step()",
+      "keywords": [
+        "neural network",
+        "deep learning",
+        "backpropagation",
+        "neuron"
+      ]
+    }
+  ]
+}
