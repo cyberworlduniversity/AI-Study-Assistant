@@ -1,0 +1,53 @@
+{
+  "slug": "web-development",
+  "name": "Web Development",
+  "topics": [
+    {
+      "title": "HTML Structure",
+      "summary": "HTML defines the structure and meaning of content on a web page.",
+      "points": "Use semantic elements such as header, nav, main, section, article and footer. Include a title, metadata and accessible labels.",
+      "flow": "HTML document → Elements → Browser DOM → Rendered page",
+      "example": "A minimal semantic page contains a header and main content.",
+      "code": "<!doctype html>\n<html lang=\"en\">\n<head><title>My Page</title></head>\n<body>\n  <header>My site</header>\n  <main><h1>Hello</h1></main>\n</body>\n</html>",
+      "keywords": [
+        "html",
+        "web",
+        "semantic",
+        "dom",
+        "website"
+      ]
+    },
+    {
+      "title": "CSS Responsive Design",
+      "summary": "Responsive design adapts layout and content to different screen sizes and input methods.",
+      "points": "Use fluid widths, flexible grids, relative units, viewport metadata and media queries. Test at narrow mobile widths first.",
+      "flow": "Viewport → CSS rules → Flexible layout → Device-sized UI",
+      "example": "Make a two-column grid become one column on small screens.",
+      "code": ".grid { display: grid; grid-template-columns: 1fr 1fr; }\n@media (max-width: 600px) {\n  .grid { grid-template-columns: 1fr; }\n}",
+      "keywords": [
+        "css",
+        "responsive",
+        "mobile",
+        "media query",
+        "grid",
+        "flexbox"
+      ]
+    },
+    {
+      "title": "JavaScript Events and DOM",
+      "summary": "JavaScript can read and update the DOM and respond to user events.",
+      "points": "Select elements with querySelector; listen with addEventListener; update text safely with textContent; validate user input.",
+      "flow": "User action → Event listener → JavaScript handler → DOM update",
+      "example": "Show a message when a button is clicked.",
+      "code": "document.querySelector('button')\n  .addEventListener('click', () => {\n    document.querySelector('#message').textContent = 'Clicked';\n  });",
+      "keywords": [
+        "javascript",
+        "js",
+        "dom",
+        "event",
+        "click",
+        "frontend"
+      ]
+    }
+  ]
+}
