@@ -25,3 +25,13 @@
 .settings-footer{display:flex;justify-content:flex-end;margin-top:18px}
 .settings-footer .send-btn{width:auto;padding:0 17px;font-size:11px}
 @media(max-width:520px){.settings-modal{padding:16px;border-radius:18px}.settings-heading h2{font-size:17px}}
+
+/* Pinned chats and richer study accents */
+.history-pin{flex:none;border:0;background:transparent;color:#a1aab5;font-size:13px;cursor:pointer;padding:2px 3px;border-radius:6px}
+.history-pin:hover{color:#667fba;background:#edf1fa}
+.history-item:has(.history-pin:first-child){transition:background .2s,transform .2s}
+.history-item:hover{transform:translateX(2px)}
+.brand-mark,.orb-inner{background:linear-gradient(145deg,#fff 10%,#edf1ff 55%,#f8eefa);color:#7785b5}
+.send-btn{background:linear-gradient(145deg,#e7edff,#f2e9f8);border-color:#fff}
+.suggestions button:hover,.subject-chip:hover{border-color:#dce2f3;background:linear-gradient(120deg,#f4f6ff,#fff5fb)}
+.settings-top:hover,.new-chat-top:hover,.menu-btn:hover{background:#eef1fb;color:#6176a8;transform:translateY(-1px)}
